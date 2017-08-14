@@ -66,9 +66,10 @@
 
 **GPML2017:**
 ```XML
-  <DataNode centerX="183.33648790746582" centerY="266.7" width="60.0" height="20.0" zOrder="32768" textLabel="PDHA2" fontSize="10" vAlign="Middle" elementID="a93" type="GeneProduct" groupRef="d74e5">
+  <DataNode elementID="a93" textLabel="PDHA2" type="GeneProduct" groupRef="d74e5" centerX="183.33648790746582" centerY="266.7" width="60.0" height="20.0" zOrder="32768" fontSize="10" vAlign="Middle">
+  ...
   </DataNode>
-  <DataNode centerX="183.33648790746582" centerY="246.7" width="60.0" height="20.0" zOrder="32768" textLabel="PDHA1" fontSize="10" vAlign="Middle" elementID="ba5" type="GeneProduct" groupRef="d74e5">
+  <DataNode elementID="ba5" textLabel="PDHA1" type="GeneProduct" groupRef="d74e5" centerX="183.33648790746582" centerY="246.7" width="60.0" height="20.0" zOrder="32768" fontSize="10" vAlign="Middle">
   </DataNode>
   <Group elementID="d74e5" />
 ```
