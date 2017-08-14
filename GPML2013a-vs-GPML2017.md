@@ -34,3 +34,25 @@
     <Xref dataSource="Entrez Gene" identifier="5130" />
   </DataNode>
 ```
+
+***
+
+### Interaction element
+**GPML2013a:**
+```XML
+  <Interaction GraphId="be454">
+    <Graphics ZOrder="12288" LineThickness="1.0">
+      <Point X="114.71819137749738" Y="572.8666666666666" GraphRef="e42" RelX="0.0" RelY="-1.0" />
+      <Point X="114.66666666666676" Y="339.86666666666673" GraphRef="dfe" RelX="0.0" RelY="1.0" ArrowHead="Arrow" />
+    </Graphics>
+    <Xref Database="" ID="" />
+  </Interaction>
+```
+**GPML2017:**
+```XML
+  <Interaction zOrder="12288" lineThickness="1.0" elementID="be454">
+    <Xref dataSource="" identifier="" />
+    <Point x="114.71819137749738" y="572.8666666666666" elementID="f2ed9" elementRef="e42" relX="0.0" relY="-1.0" />
+    <Point x="114.66666666666676" y="339.86666666666673" elementID="b0ef5" elementRef="dfe" relX="0.0" relY="1.0" arrowHead="Arrow" />
+  </Interaction>
+```
