@@ -9,7 +9,7 @@
 -> 
 
 ```XML
-<Pathway xmlns="http://pathvisio.org/GPML/2017" name="Acetylcholine Synthesis" organism="Homo sapiens" boardWidth="829.0515247108307" boardHeight="621.8666666666666">
+<Pathway xmlns="http://pathvisio.org/GPML/2017" name="Acetylcholine Synthesis" organism="Homo sapiens" width="829.0515247108307" height="621.8666666666666">
   ...
 </Pathway>
 ```
