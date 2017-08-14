@@ -1,3 +1,7 @@
+### Complete GPML files
+* [GPML2013a for WP528_79855](https://github.com/PathVisio/libGPML/blob/master/testData/2017a/Sample%20Conversions/WP528_79855.gpml)
+* [GPML2017 for WP528_79855](https://github.com/PathVisio/libGPML/blob/master/testData/2017a/Sample%20Conversions/WP528_79855%20(2017).gpml)
+
 ### Pathway element
 **GPML2013a:**
 ```XML
