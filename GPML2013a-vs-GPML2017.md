@@ -87,6 +87,8 @@
 ### Citations
 **GPML2013a:**
 ```XML
+  <BiopaxRef>dbc</BiopaxRef>
+  ...
   <Biopax>
     <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dbc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6867732</bp:ID>
@@ -102,6 +104,8 @@
 
 **GPML2017:**
 ```XML
+  <CitationRef citationID="dbc" />
+  ...
   <Citations>
     <Citation citationID="dbc" URL="" title="Choline and cholinergic neurons." year="1983" source="Science">
       <Xref dataSource="PubMed" identifier="6867732" />
@@ -109,4 +113,29 @@
       <Author name="Wurtman RJ" />
     </Citation>
   </Citations>
+```
+
+
+***
+
+### Ontology Tags
+**GPML2013a:**
+```XML
+  <!-- no reference in the pathway -->
+  <Biopax>
+    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
+      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">acetylcholine metabolic pathway</bp:TERM>
+      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000408</bp:ID>
+      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    </bp:openControlledVocabulary>
+  </Biopax>
+```
+
+**GPML2017:**
+```XML
+  <OntologyTermRef ontologyTermID="PW:0000408" /> <!-- reference in the pathway element -->
+  ...
+  <OntologyTerms>
+    <OntologyTerm ontologyTermID="PW:0000408" term="acetylcholine metabolic pathway" ontology="Pathway Ontology" />
+  </OntologyTerms>
 ```
