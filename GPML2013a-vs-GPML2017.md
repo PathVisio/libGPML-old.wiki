@@ -56,3 +56,19 @@
     <Point x="114.66666666666676" y="339.86666666666673" elementID="b0ef5" elementRef="dfe" relX="0.0" relY="1.0" arrowHead="Arrow" />
   </Interaction>
 ```
+
+***
+
+### Groups
+**GPML2013a:**
+```XML
+```
+
+**GPML2017:**
+```XML
+  <DataNode centerX="183.33648790746582" centerY="266.7" width="60.0" height="20.0" zOrder="32768" textLabel="PDHA2" fontSize="10" vAlign="Middle" elementID="a93" type="GeneProduct" groupRef="d74e5">
+  </DataNode>
+  <DataNode centerX="183.33648790746582" centerY="246.7" width="60.0" height="20.0" zOrder="32768" textLabel="PDHA1" fontSize="10" vAlign="Middle" elementID="ba5" type="GeneProduct" groupRef="d74e5">
+  </DataNode>
+  <Group elementID="d74e5" />
+```
