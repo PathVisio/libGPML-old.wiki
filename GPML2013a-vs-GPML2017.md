@@ -81,3 +81,32 @@
   </DataNode>
   <Group elementID="d74e5" />
 ```
+
+***
+
+### Citations
+**GPML2013a:**
+```XML
+  <Biopax>
+    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dbc">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6867732</bp:ID>
+      <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
+      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Choline and cholinergic neurons.</bp:TITLE>
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Science</bp:SOURCE>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1983</bp:YEAR>
+      <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blusztajn JK</bp:AUTHORS>
+      <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wurtman RJ</bp:AUTHORS>
+    </bp:PublicationXref>
+  </Biopax>
+```
+
+**GPML2017:**
+```XML
+  <Citations>
+    <Citation title="Choline and cholinergic neurons." URL="" citationID="dbc" year="1983" source="Science">
+      <Xref dataSource="PubMed" identifier="6867732" />
+      <Author name="Blusztajn JK" />
+      <Author name="Wurtman RJ" />
+    </Citation>
+  </Citations>
+```
