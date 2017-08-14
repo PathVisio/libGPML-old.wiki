@@ -29,7 +29,7 @@
 ```
 **GPML2017:**
 ```XML
-  <DataNode centerX="656.9484752891697" centerY="200.46971608832808" width="60.0" height="20.0" zOrder="32768" textLabel="PCYT1A" fontSize="10" vAlign="Middle" elementID="a69" type="GeneProduct">
+  <DataNode elementID="a69" textLabel="PCYT1A" type="GeneProduct" centerX="656.9484752891697" centerY="200.46971608832808" width="60.0" height="20.0" zOrder="32768" fontSize="10" vAlign="Middle">
     <Attribute key="org.pathvisio.model.BackpageHead" value="PCYT1A | phosphate cytidylyltransferase 1 chol..." />
     <Xref dataSource="Entrez Gene" identifier="5130" />
   </DataNode>
@@ -50,10 +50,10 @@
 ```
 **GPML2017:**
 ```XML
-  <Interaction zOrder="12288" lineThickness="1.0" elementID="be454">
+  <Interaction elementID="be454" lineThickness="1.0" zOrder="12288">
     <Xref dataSource="" identifier="" />
-    <Point x="114.71819137749738" y="572.8666666666666" elementID="f2ed9" elementRef="e42" relX="0.0" relY="-1.0" />
-    <Point x="114.66666666666676" y="339.86666666666673" elementID="b0ef5" elementRef="dfe" relX="0.0" relY="1.0" arrowHead="Arrow" />
+    <Point elementID="f2ed9" elementRef="e42" x="114.71819137749738" y="572.8666666666666" relX="0.0" relY="-1.0" />
+    <Point elementID="b0ef5" elementRef="dfe" arrowHead="Arrow" x="114.66666666666676" y="339.86666666666673" relX="0.0" relY="1.0"/>
   </Interaction>
 ```
 
@@ -103,7 +103,7 @@
 **GPML2017:**
 ```XML
   <Citations>
-    <Citation title="Choline and cholinergic neurons." URL="" citationID="dbc" year="1983" source="Science">
+    <Citation citationID="dbc" URL="" title="Choline and cholinergic neurons." year="1983" source="Science">
       <Xref dataSource="PubMed" identifier="6867732" />
       <Author name="Blusztajn JK" />
       <Author name="Wurtman RJ" />
