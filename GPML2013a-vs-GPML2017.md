@@ -1,7 +1,9 @@
 ### Pathway element
-```<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Acetylcholine Synthesis" Organism="Homo sapiens">
+```XML
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Acetylcholine Synthesis" Organism="Homo sapiens">
   <Graphics BoardWidth="829.0515247108307" BoardHeight="621.8666666666666" />
-</Pathway>```
+</Pathway>
+```
 
 -> 
 
