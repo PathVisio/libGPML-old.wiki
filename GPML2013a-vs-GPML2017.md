@@ -63,14 +63,10 @@
 **GPML2013a:**
 ```XML
   <DataNode TextLabel="PDHA1" GraphId="ba5" Type="GeneProduct" GroupRef="dc39d">
-    <Attribute Key="org.pathvisio.model.BackpageHead" Value="PDHA1 | pyruvate dehydrogenase (lipoamide) alph..." />
-    <Graphics CenterX="183.33648790746582" CenterY="246.7" Width="60.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" />
-    <Xref Database="Entrez Gene" ID="5160" />
+  ...
   </DataNode>
   <DataNode TextLabel="PDHA2" GraphId="a93" Type="GeneProduct" GroupRef="dc39d">
-    <Attribute Key="org.pathvisio.model.BackpageHead" Value="PDHA2 | pyruvate dehydrogenase (lipoamide) alph..." />
-    <Graphics CenterX="183.33648790746582" CenterY="266.7" Width="60.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" />
-    <Xref Database="Entrez Gene" ID="5161" />
+  ...
   </DataNode>
   <Group GroupId="dc39d" GraphId="d74e5" />
 ```
